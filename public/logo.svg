@@ -1,0 +1,13 @@
+<svg viewBox="0 0 1000 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1000" height="800" fill="#F8F7F2"/>
+  
+  <!-- Four circles (2x2 grid) -->
+  <circle cx="207" cy="457" r="90" fill="#6AACC3"/>
+  <circle cx="357" cy="457" r="90" fill="#6AACC3"/>
+  <circle cx="207" cy="607" r="90" fill="#6AACC3"/>
+  <circle cx="357" cy="607" r="90" fill="#6AACC3"/>
+  
+  <!-- Text -->
+  <text x="480" y="580" font-family="Arial, sans-serif" font-size="140" font-weight="bold" fill="#161616">DEVCRUX SOL</text>
+</svg>
